@@ -3,6 +3,10 @@
 # so anything only on the server would be wiped).
 # HTTPS is forced in the DreamHost panel, not here.
 
+# Missing pages get the site's own branded 404 (out/404.html) with a real
+# 404 status, instead of Apache's bare default page.
+ErrorDocument 404 /404.html
+
 RewriteEngine On
 
 # www -> apex, one 301 hop
