@@ -181,7 +181,7 @@ export default function StoryPage() {
 
           <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
             <Link href="/shop" className="btn btn-primary">Shop the collection</Link>
-            <Link href="/contact" className="btn btn-outline" style={{ color: 'var(--ocean)', borderColor: 'var(--ocean)' }}>
+            <Link href="/contact" className="btn btn-outline btn-outline-ocean">
               Get in touch
             </Link>
           </div>

@@ -167,7 +167,7 @@ export default function HomePage() {
               </p>
               <div style={{ display: 'flex', gap: '1rem', marginTop: '1.5rem', flexWrap: 'wrap' }}>
                 <Link href="/shop/hats" className="btn btn-primary">Shop the Hats</Link>
-                <Link href="/story" className="btn btn-outline" style={{ color: 'var(--ocean)', borderColor: 'var(--ocean)' }}>Our Story</Link>
+                <Link href="/story" className="btn btn-outline btn-outline-ocean">Our Story</Link>
               </div>
             </div>
           </Reveal>
@@ -191,7 +191,7 @@ export default function HomePage() {
               </p>
               <div style={{ display: 'flex', gap: '1rem', marginTop: '1.5rem', flexWrap: 'wrap' }}>
                 <Link href="/shop/hats" className="btn btn-primary">Shop the Hats</Link>
-                <Link href="/story" className="btn btn-outline" style={{ color: 'var(--ocean)', borderColor: 'var(--ocean)' }}>Our Story</Link>
+                <Link href="/story" className="btn btn-outline btn-outline-ocean">Our Story</Link>
               </div>
             </div>
           </Reveal>
