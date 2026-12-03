@@ -8,7 +8,7 @@ import { shopifyPolicies } from '@/data/policies.generated'
 export const metadata: Metadata = pageMetadata({
   path: '/returns/',
   title: 'Returns & Refunds',
-  description: 'Salted Soul return and refund policy — how to request a return and get refunded.',
+  description: 'Salted Soul return and refund policy: how to request a return and get refunded.',
 })
 
 export default function ReturnsPage() {

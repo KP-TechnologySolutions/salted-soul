@@ -60,7 +60,7 @@ const CartDrawer: React.FC<CartDrawerProps> = ({ isOpen, onClose }) => {
     // Until the Shopify store + Storefront token are configured (see
     // docs/SHOPIFY-SETUP.md) there is no real checkout to hand off to.
     if (!isShopifyConfigured()) {
-      setCheckoutError('Checkout is not connected yet — Shopify store setup pending.')
+      setCheckoutError('Checkout is not connected yet. Shopify store setup pending.')
       return
     }
 

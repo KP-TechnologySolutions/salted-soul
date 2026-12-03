@@ -7,8 +7,8 @@ import { JsonLd, breadcrumbJsonLd } from '@/lib/jsonld'
 
 export const metadata: Metadata = pageMetadata({
   path: '/seasoned/',
-  title: 'Seasoned — Faith, the Coast & Conversations Worth Having',
-  description: 'Stories, devotions, and everyday encouragement from Salted Soul — faith-forward reflections on grace, the Lowcountry coast, and conversations worth having.',
+  title: 'Seasoned: Faith, the Coast & Conversations Worth Having',
+  description: 'Stories, devotions, and everyday encouragement from Salted Soul: faith-forward reflections on grace, the Lowcountry coast, and conversations worth having.',
   keywords: ['christian blog', 'faith devotionals', 'coastal christian', 'charleston christian', 'salted soul stories'],
 })
 

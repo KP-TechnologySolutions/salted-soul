@@ -5,7 +5,7 @@ import HomePage from '@/components/home/HomePage'
 // a client component). Self-canonical: https://saltedsoulsc.com/
 const title = 'Salted Soul - Christian Hats with Soul & Salt'
 const description =
-  'Christian trucker hats with authentic, faith-rooted designs from Charleston, SC. Coastal style that sparks real conversations about Jesus. 10% of profits support local ministries.'
+  'Christian trucker hats from Charleston, SC with faith-rooted designs that spark real conversations about Jesus. 10% of profits support local ministries.'
 
 export const metadata: Metadata = {
   title: { absolute: title },

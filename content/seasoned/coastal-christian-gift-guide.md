@@ -1,6 +1,6 @@
 ---
 title: "Coastal Christian Gifts They'll Actually Wear"
-excerpt: "Faith gifts have a reputation — and it's usually a mug with too many words on it. Here's how to give something the beach-loving believer in your life will actually use."
+excerpt: "Faith gifts have a reputation, and it's usually a mug with too many words on it. Here's something the beach-loving believer in your life will actually use."
 date: "2026-07-08"
 coverImage: "/salted-soul-hats-charleston.webp"
 coverAlt: "Five Salted Soul trucker hats lined up on a dock table with the Ravenel Bridge and Charleston harbor behind them"

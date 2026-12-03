@@ -154,7 +154,7 @@ export default function HomePage() {
             <div className="product-image">
               <Picture
                 name="charleston-snapback"
-                alt="Charleston Snapback — Holy City design"
+                alt="Charleston Snapback, Holy City design"
                 sizes="(max-width: 768px) calc(100vw - 30px), 560px"
                 style={{ width: '100%', height: 'auto' }}
               />
@@ -162,7 +162,7 @@ export default function HomePage() {
             <div className="product-info">
               <h2>Charleston Snapback</h2>
               <p>
-                Where Charleston charm meets Kingdom calling. This isn&apos;t just a hat — it&apos;s a conversation
+                Where Charleston charm meets Kingdom calling. This isn&apos;t just a hat. It&apos;s a conversation
                 starter about the God who makes all things beautiful.
               </p>
               <div style={{ display: 'flex', gap: '1rem', marginTop: '1.5rem', flexWrap: 'wrap' }}>
@@ -185,7 +185,7 @@ export default function HomePage() {
             <div className="product-info">
               <h2>Designed and Embroidered in Charleston, SC</h2>
               <p>
-                Every hat is made by hand, one at a time — no mass production, no shortcuts.
+                Every hat is made by hand, one at a time. No mass production, no shortcuts.
                 What you wear started on a workbench in the Lowcountry, shaped with the same
                 care and intention we put into every design.
               </p>
@@ -204,7 +204,7 @@ export default function HomePage() {
           <Reveal className="section-header">
             <h2 className="section-title" style={{ color: 'white' }}>Live your faith in style</h2>
             <p className="section-subtitle" style={{ color: 'rgba(255,255,255,0.82)' }}>
-              Salted Soul hats, made for Charleston, SC life — designed to spark meaningful
+              Salted Soul hats, made for Charleston, SC life and designed to spark meaningful
               conversations and represent your faith with authentic coastal style.
             </p>
           </Reveal>

@@ -6,7 +6,7 @@ import Link from 'next/link'
 export const metadata: Metadata = pageMetadata({
   path: '/story/',
   title: 'Our Story',
-  description: 'How a few simple "nuggets" God placed on our hearts became Salted Soul — a coastal Christian apparel brand built by Mark & Carol to point people to the Gospel.',
+  description: 'How a few simple "nuggets" God placed on our hearts became Salted Soul, a coastal Christian apparel brand built by Mark & Carol.',
 })
 
 export default function StoryPage() {
