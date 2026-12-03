@@ -42,7 +42,7 @@ const ContactInfo: React.FC = () => {
               Mt Pleasant, SC 29466
             </address>
             <p className="text-sm text-charcoal-500 mt-2">
-              For mail and correspondence — not a retail location.
+              For mail and correspondence only (not a retail location).
               Email is the fastest way to reach us.
             </p>
           </div>

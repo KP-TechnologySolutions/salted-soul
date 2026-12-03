@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: '%s | Salted Soul',
     default: 'Salted Soul - Christian Apparel with Soul & Salt',
   },
-  description: 'Christian apparel with authentic, faith-rooted designs. Bold faith meets coastal style in pieces that spark real conversations about Jesus. Premium quality, Kingdom impact.',
+  description: 'Christian apparel with authentic, faith-rooted designs. Bold faith meets coastal style in pieces that spark real conversations about Jesus.',
   keywords: [
     'christian apparel',
     'faith clothing', 

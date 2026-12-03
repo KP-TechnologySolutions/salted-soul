@@ -1,12 +1,12 @@
 import { Metadata } from 'next'
 import { pageMetadata } from '@/lib/seo'
-import Image from 'next/image'
+import Picture from '@/components/ui/Picture'
 import Link from 'next/link'
 
 export const metadata: Metadata = pageMetadata({
   path: '/story/',
   title: 'Our Story',
-  description: 'How a few simple "nuggets" God placed on our hearts became Salted Soul — a coastal Christian apparel brand built by Mark & Carol to point people to the Gospel.',
+  description: 'How a few simple "nuggets" God placed on our hearts became Salted Soul, a coastal Christian apparel brand built by Mark & Carol.',
 })
 
 export default function StoryPage() {
@@ -15,11 +15,11 @@ export default function StoryPage() {
       {/* Hero Section */}
       <section className="relative h-96 flex items-center justify-center overflow-hidden bg-charcoal-900">
         <div className="absolute inset-0 w-full h-full">
-          <Image
-            src="/hero-bg.webp"
+          <Picture
+            name="story-hero"
             alt="Salted Soul coastal vintage design"
-            fill
-            className="object-cover object-center"
+            sizes="100vw"
+            className="absolute inset-0 w-full h-full object-cover object-center"
             priority
           />
           <div className="absolute inset-0 bg-black/60" />
@@ -63,11 +63,11 @@ export default function StoryPage() {
             </div>
 
             <div className="relative aspect-square rounded-2xl overflow-hidden shadow-2xl">
-              <Image
-                src="/our-story-sunset.webp"
+              <Picture
+                name="cover-sunset"
                 alt="A cross made of stones arranged on a rock at the beach, with the ocean behind on the South Carolina coast"
-                fill
-                className="object-cover object-center"
+                sizes="(max-width: 1023px) calc(100vw - 30px), 600px"
+                className="absolute inset-0 w-full h-full object-cover object-center"
               />
             </div>
           </div>
@@ -80,11 +80,11 @@ export default function StoryPage() {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="order-2 lg:order-1">
               <div className="relative aspect-square rounded-2xl overflow-hidden shadow-2xl">
-                <Image
-                  src="/mark-carol-2.webp"
+                <Picture
+                  name="story-couple"
                   alt="Mark and Carol watching the sunset together on a South Carolina beach"
-                  fill
-                  className="object-cover object-center"
+                  sizes="(max-width: 1023px) calc(100vw - 30px), 600px"
+                  className="absolute inset-0 w-full h-full object-cover object-center"
                 />
               </div>
             </div>
@@ -121,11 +121,11 @@ export default function StoryPage() {
       {/* Closing photo (PLACEHOLDER — replace with the photo provided for the last paragraph) */}
       <section className="relative h-[26rem] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
-          <Image
-            src="/banner-salted-soul.webp"
+          <Picture
+            name="story-banner"
             alt="Charleston harbor and the Ravenel Bridge at sunset"
-            fill
-            className="object-cover object-center"
+            sizes="100vw"
+            className="absolute inset-0 w-full h-full object-cover object-center"
           />
           <div className="absolute inset-0 bg-charcoal-900/55" />
         </div>
@@ -181,7 +181,7 @@ export default function StoryPage() {
 
           <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
             <Link href="/shop" className="btn btn-primary">Shop the collection</Link>
-            <Link href="/contact" className="btn btn-outline" style={{ color: 'var(--ocean)', borderColor: 'var(--ocean)' }}>
+            <Link href="/contact" className="btn btn-outline btn-outline-ocean">
               Get in touch
             </Link>
           </div>

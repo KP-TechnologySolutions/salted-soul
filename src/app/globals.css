@@ -146,7 +146,8 @@ h1, h2, h3, .section-title, .hero-content h1, .product-info h2,
   font-weight: 600;
   text-decoration: none;
   border-radius: 12px;
-  transition: all 0.3s ease;
+  /* Listed, not `all`: the keyboard focus ring must appear instantly. */
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
   cursor: pointer;
   border: none;
 }
@@ -177,6 +178,24 @@ h1, h2, h3, .section-title, .hero-content h1, .product-info h2,
 .btn-outline:hover {
   background: white;
   color: #333;
+}
+
+/* Outline button on light sections: ocean text, fills ocean on hover. */
+.btn-outline.btn-outline-ocean {
+  color: var(--ocean);
+  border-color: var(--ocean);
+}
+.btn-outline.btn-outline-ocean:hover {
+  background: var(--ocean);
+  color: white;
+}
+
+/* Keyboard focus that shows on light and dark sections alike:
+   a white ring inside a dark outline. */
+.btn:focus-visible {
+  outline: 3px solid var(--ocean-night);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px white;
 }
 
 /* Trust Indicators */

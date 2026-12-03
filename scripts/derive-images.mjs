@@ -45,6 +45,15 @@ const IMAGES = [
   { key: 'rainbow-row', src: 'assets-src/lifestyle/rainbow-row-salted-soul.webp', widths: [400, 600, 800, 1200] },
   { key: 'harbor', src: 'assets-src/lifestyle/charleston-lifestyle-2.png', widths: [400, 600, 736] },
   { key: 'southern-faith', src: 'assets-src/lifestyle/chatgpt-charleston-1.png', widths: [400, 600, 800] },
+  // Seasoned blog covers (card ~400px wide on /seasoned/, ~800px on the post).
+  // Originals stay in public/: posts point at them for share images + JSON-LD.
+  { key: 'cover-sunset', src: 'public/our-story-sunset.webp', widths: [400, 600, 800, 1050] },
+  { key: 'cover-hero', src: 'public/saltedsoulhero.webp', widths: [400, 600, 800, 1200] },
+  { key: 'cover-quiet-places', src: 'public/lifestyle/charleston-lifestyle-1.png', widths: [400, 600, 740] },
+  // /story/ photos. Originals stay in public/ (other pages and posts use some).
+  { key: 'story-hero', src: 'public/hero-bg.webp', widths: [640, 960, 1536] },
+  { key: 'story-couple', src: 'public/mark-carol-2.webp', widths: [400, 600, 800, 1200] },
+  { key: 'story-banner', src: 'public/banner-salted-soul.webp', widths: [800, 1200, 1600, 1983] },
 ]
 
 const enc = {

@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
   // for. The layout's title template appends "| Salted Soul".
   const title = isHat ? `${product.name} Christian Trucker Hat` : product.name
   const description = isHat
-    ? `${product.name} Richardson 112 trucker hat from Salted Soul, Christian coastal apparel from Mt Pleasant, SC. Adjustable snapback, one size fits most. $${product.price}.`
+    ? `${product.name} Richardson 112 trucker hat. Christian coastal apparel from Mt Pleasant, SC. Adjustable snapback, $${product.price}.`
     : product.shortDescription || product.description
 
   return pageMetadata({

@@ -101,14 +101,17 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
               {product.images.map((image, index) => (
                 <button
                   key={image.id}
+                  type="button"
                   onClick={() => setSelectedImage(index)}
-                  className={`aspect-square bg-gray-50 rounded-lg overflow-hidden border-2 transition-colors ${
+                  aria-label={`Show photo ${index + 1} of ${product.images.length}`}
+                  aria-pressed={selectedImage === index}
+                  className={`min-w-0 aspect-square bg-gray-50 rounded-lg overflow-hidden border-2 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ocean-600 ${
                     selectedImage === index ? 'border-ocean-500' : 'border-transparent hover:border-gray-300'
                   }`}
                 >
                   <ShopifyImage
                     src={image.url}
-                    alt={image.altText}
+                    alt=""
                     square
                     widths={[150, 300]}
                     sizes="(max-width: 1023px) 25vw, 130px"

@@ -97,5 +97,71 @@
       "webp": "/img/southern-faith-f3fab3b9-400.webp 400w, /img/southern-faith-f3fab3b9-600.webp 600w, /img/southern-faith-f3fab3b9-800.webp 800w",
       "jpg": "/img/southern-faith-f3fab3b9-400.jpg 400w, /img/southern-faith-f3fab3b9-600.jpg 600w, /img/southern-faith-f3fab3b9-800.jpg 800w"
     }
+  },
+  "cover-sunset": {
+    "width": 1050,
+    "height": 1400,
+    "fallbackType": "jpg",
+    "fallback": "/img/cover-sunset-ba10fffd-1050.jpg",
+    "srcset": {
+      "avif": "/img/cover-sunset-ba10fffd-400.avif 400w, /img/cover-sunset-ba10fffd-600.avif 600w, /img/cover-sunset-ba10fffd-800.avif 800w, /img/cover-sunset-ba10fffd-1050.avif 1050w",
+      "webp": "/img/cover-sunset-ba10fffd-400.webp 400w, /img/cover-sunset-ba10fffd-600.webp 600w, /img/cover-sunset-ba10fffd-800.webp 800w, /img/cover-sunset-ba10fffd-1050.webp 1050w",
+      "jpg": "/img/cover-sunset-ba10fffd-400.jpg 400w, /img/cover-sunset-ba10fffd-600.jpg 600w, /img/cover-sunset-ba10fffd-800.jpg 800w, /img/cover-sunset-ba10fffd-1050.jpg 1050w"
+    }
+  },
+  "cover-hero": {
+    "width": 1536,
+    "height": 1024,
+    "fallbackType": "jpg",
+    "fallback": "/img/cover-hero-2d7dc946-1200.jpg",
+    "srcset": {
+      "avif": "/img/cover-hero-2d7dc946-400.avif 400w, /img/cover-hero-2d7dc946-600.avif 600w, /img/cover-hero-2d7dc946-800.avif 800w, /img/cover-hero-2d7dc946-1200.avif 1200w",
+      "webp": "/img/cover-hero-2d7dc946-400.webp 400w, /img/cover-hero-2d7dc946-600.webp 600w, /img/cover-hero-2d7dc946-800.webp 800w, /img/cover-hero-2d7dc946-1200.webp 1200w",
+      "jpg": "/img/cover-hero-2d7dc946-400.jpg 400w, /img/cover-hero-2d7dc946-600.jpg 600w, /img/cover-hero-2d7dc946-800.jpg 800w, /img/cover-hero-2d7dc946-1200.jpg 1200w"
+    }
+  },
+  "cover-quiet-places": {
+    "width": 740,
+    "height": 554,
+    "fallbackType": "jpg",
+    "fallback": "/img/cover-quiet-places-f37b15fd-740.jpg",
+    "srcset": {
+      "avif": "/img/cover-quiet-places-f37b15fd-400.avif 400w, /img/cover-quiet-places-f37b15fd-600.avif 600w, /img/cover-quiet-places-f37b15fd-740.avif 740w",
+      "webp": "/img/cover-quiet-places-f37b15fd-400.webp 400w, /img/cover-quiet-places-f37b15fd-600.webp 600w, /img/cover-quiet-places-f37b15fd-740.webp 740w",
+      "jpg": "/img/cover-quiet-places-f37b15fd-400.jpg 400w, /img/cover-quiet-places-f37b15fd-600.jpg 600w, /img/cover-quiet-places-f37b15fd-740.jpg 740w"
+    }
+  },
+  "story-hero": {
+    "width": 1536,
+    "height": 1024,
+    "fallbackType": "jpg",
+    "fallback": "/img/story-hero-1a247a4d-1536.jpg",
+    "srcset": {
+      "avif": "/img/story-hero-1a247a4d-640.avif 640w, /img/story-hero-1a247a4d-960.avif 960w, /img/story-hero-1a247a4d-1536.avif 1536w",
+      "webp": "/img/story-hero-1a247a4d-640.webp 640w, /img/story-hero-1a247a4d-960.webp 960w, /img/story-hero-1a247a4d-1536.webp 1536w",
+      "jpg": "/img/story-hero-1a247a4d-640.jpg 640w, /img/story-hero-1a247a4d-960.jpg 960w, /img/story-hero-1a247a4d-1536.jpg 1536w"
+    }
+  },
+  "story-couple": {
+    "width": 1402,
+    "height": 1122,
+    "fallbackType": "jpg",
+    "fallback": "/img/story-couple-5b522774-1200.jpg",
+    "srcset": {
+      "avif": "/img/story-couple-5b522774-400.avif 400w, /img/story-couple-5b522774-600.avif 600w, /img/story-couple-5b522774-800.avif 800w, /img/story-couple-5b522774-1200.avif 1200w",
+      "webp": "/img/story-couple-5b522774-400.webp 400w, /img/story-couple-5b522774-600.webp 600w, /img/story-couple-5b522774-800.webp 800w, /img/story-couple-5b522774-1200.webp 1200w",
+      "jpg": "/img/story-couple-5b522774-400.jpg 400w, /img/story-couple-5b522774-600.jpg 600w, /img/story-couple-5b522774-800.jpg 800w, /img/story-couple-5b522774-1200.jpg 1200w"
+    }
+  },
+  "story-banner": {
+    "width": 1983,
+    "height": 793,
+    "fallbackType": "jpg",
+    "fallback": "/img/story-banner-45b232dd-1983.jpg",
+    "srcset": {
+      "avif": "/img/story-banner-45b232dd-800.avif 800w, /img/story-banner-45b232dd-1200.avif 1200w, /img/story-banner-45b232dd-1600.avif 1600w, /img/story-banner-45b232dd-1983.avif 1983w",
+      "webp": "/img/story-banner-45b232dd-800.webp 800w, /img/story-banner-45b232dd-1200.webp 1200w, /img/story-banner-45b232dd-1600.webp 1600w, /img/story-banner-45b232dd-1983.webp 1983w",
+      "jpg": "/img/story-banner-45b232dd-800.jpg 800w, /img/story-banner-45b232dd-1200.jpg 1200w, /img/story-banner-45b232dd-1600.jpg 1600w, /img/story-banner-45b232dd-1983.jpg 1983w"
+    }
   }
 }

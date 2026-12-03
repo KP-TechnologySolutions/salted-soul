@@ -40,8 +40,11 @@ export function pageMetadata({
 }): Metadata {
   const shareTitle = `${title} | ${SITE_NAME}`
   const ogImages = images && images.length > 0 ? images : [DEFAULT_IMAGE]
+  // Search results cut titles past ~70 characters. When the brand suffix
+  // would push it over, drop the suffix for this page only.
+  const fullTitle = `${title} | ${SITE_NAME}`
   return {
-    title,
+    title: fullTitle.length > 70 ? { absolute: title } : title,
     description,
     ...(keywords && { keywords }),
     alternates: { canonical: path },
