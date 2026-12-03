@@ -1,7 +1,7 @@
 import { Metadata } from 'next'
 import { pageMetadata } from '@/lib/seo'
 import Link from 'next/link'
-import Image from 'next/image'
+import PostCover from '@/components/content/PostCover'
 import { getAllPosts, formatDate } from '@/lib/posts'
 import { JsonLd, breadcrumbJsonLd } from '@/lib/jsonld'
 
@@ -35,15 +35,15 @@ export default function SeasonedPage() {
             <p className="text-center text-charcoal-600">New stories are coming soon.</p>
           ) : (
             <div className="grid gap-x-10 gap-y-14 md:grid-cols-2 lg:grid-cols-3">
-              {posts.map((post) => (
-                <Link key={post.slug} href={`/seasoned/${post.slug}`} className="group block">
+              {posts.map((post, i) => (
+                <Link key={post.slug} href={`/seasoned/${post.slug}`} className="group block min-w-0">
                   <div className="relative aspect-[16/10] rounded-2xl overflow-hidden shadow-[var(--shadow-md)] mb-5">
-                    <Image
+                    <PostCover
                       src={post.coverImage}
                       alt={post.coverAlt}
-                      fill
-                      className="object-cover object-center transition-transform duration-300 group-hover:scale-105"
-                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
+                      sizes="(max-width: 768px) calc(100vw - 30px), (max-width: 1024px) 50vw, 400px"
+                      priority={i === 0}
                     />
                   </div>
                   <div className="text-sm text-charcoal-500 mb-2">

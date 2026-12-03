@@ -1,7 +1,7 @@
 import { Metadata } from 'next'
 import { pageMetadata } from '@/lib/seo'
 import Link from 'next/link'
-import Image from 'next/image'
+import PostCover from '@/components/content/PostCover'
 import { notFound } from 'next/navigation'
 import { getPostSlugs, getPostBySlug, formatDate, type Post } from '@/lib/posts'
 import { JsonLd, breadcrumbJsonLd, SITE } from '@/lib/jsonld'
@@ -86,12 +86,11 @@ export default async function PostPage({ params }: Params) {
         {/* Cover */}
         <div className="container-narrow -mt-10">
           <div className="relative aspect-[16/9] rounded-2xl overflow-hidden shadow-[var(--shadow-lg)]">
-            <Image
+            <PostCover
               src={post.coverImage}
               alt={post.coverAlt}
-              fill
-              className="object-cover object-center"
-              sizes="(max-width: 900px) 100vw, 800px"
+              className="absolute inset-0 w-full h-full object-cover object-center"
+              sizes="(max-width: 900px) calc(100vw - 30px), 800px"
               priority
             />
           </div>
